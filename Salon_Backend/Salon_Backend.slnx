@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Salon_Backend.Datos/Salon_Backend.Datos.csproj" />
+  <Project Path="Salon_Backend.Logica/Salon_Backend.Logica.csproj" />
+  <Project Path="Salon_Backend/Salon_Backend.csproj">
+    <BuildDependency Project="Salon_Backend.Datos/Salon_Backend.Datos.csproj" />
+    <BuildDependency Project="Salon_Backend.Logica/Salon_Backend.Logica.csproj" />
+  </Project>
+</Solution>
