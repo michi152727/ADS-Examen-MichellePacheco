@@ -19,4 +19,9 @@
     <Folder Include="Infrastructure\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Salon_Backend.Datos\Salon_Backend.Datos.csproj" />
+    <ProjectReference Include="..\Salon_Backend.Logica\Salon_Backend.Logica.csproj" />
+  </ItemGroup>
+
 </Project>
