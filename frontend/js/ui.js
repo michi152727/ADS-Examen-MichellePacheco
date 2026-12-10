@@ -4,6 +4,14 @@ export function money(value) {
   return `L ${Number(value || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 }
 
+export function formatearDuracion(minutos) {
+  const total = Number(minutos);
+  if (total < 60) return `${total} min`;
+  const horas = Math.floor(total / 60);
+  const minutosRestantes = total % 60;
+  return minutosRestantes === 0 ? `${horas} h` : `${horas} h ${minutosRestantes} min`;
+}
+
 export function formatDate(value) {
   if (!value) return '—';
   return new Intl.DateTimeFormat('es-HN', { day: '2-digit', month: 'short', year: 'numeric' }).format(new Date(`${String(value).slice(0, 10)}T12:00:00`));
@@ -96,9 +104,9 @@ export function bindFieldValidation(form, rules) {
 
 export function renderShell(activePage, title, subtitle) {
   const nav = [
-    ['index.html', 'Dashboard', '◫'], ['#citas', 'Citas', '◷'], ['clientes.html', 'Clientes', '♙'],
+    ['index.html', 'Dashboard', '◫'], ['citas.html', 'Citas', '◷'], ['clientes.html', 'Clientes', '♙'],
     ['servicios.html', 'Servicios', '✳'], ['estilistas.html', 'Estilistas', '✧'],
-    ['horarios.html', 'Horarios', '▦'], ['#reportes', 'Reportes', '⌁']
+    ['horarios.html', 'Horarios', '▦'], ['reportes.html', 'Reportes', '⌁']
   ];
   document.querySelector('#appShell').innerHTML = `
     <aside class="sidebar" id="sidebar">
