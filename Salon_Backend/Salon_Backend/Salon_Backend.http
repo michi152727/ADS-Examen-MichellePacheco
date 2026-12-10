@@ -1,6 +1,71 @@
 @Salon_Backend_HostAddress = http://localhost:5268
 
-GET {{Salon_Backend_HostAddress}}/weatherforecast/
+### Categorías
+GET {{Salon_Backend_HostAddress}}/api/categorias-servicio
 Accept: application/json
 
 ###
+### Clientes con búsqueda
+GET {{Salon_Backend_HostAddress}}/api/clientes?busqueda=Ana
+Accept: application/json
+
+### Crear cliente
+POST {{Salon_Backend_HostAddress}}/api/clientes
+Content-Type: application/json
+
+{
+  "nombre": "Cliente de prueba",
+  "telefono": "9999-0000",
+  "correo": "cliente@example.com",
+  "fechaNacimiento": "1990-01-01",
+  "notas": ""
+}
+
+### Servicios
+GET {{Salon_Backend_HostAddress}}/api/servicios
+Accept: application/json
+
+### Estilistas
+GET {{Salon_Backend_HostAddress}}/api/estilistas
+Accept: application/json
+
+### Horarios
+GET {{Salon_Backend_HostAddress}}/api/horarios
+Accept: application/json
+
+### Citas filtradas
+GET {{Salon_Backend_HostAddress}}/api/citas?fecha=2026-01-12&estilistaId=1&estado=Confirmada&clienteId=1
+Accept: application/json
+
+### Crear cita
+POST {{Salon_Backend_HostAddress}}/api/citas
+Content-Type: application/json
+
+{
+  "clienteId": 1,
+  "estilistaId": 2,
+  "fecha": "2026-02-02",
+  "horaInicio": "09:00:00",
+  "estado": "Pendiente",
+  "observaciones": "",
+  "detalles": [ { "servicioId": 2, "cantidad": 1 } ]
+}
+
+### Registrar pago
+POST {{Salon_Backend_HostAddress}}/api/pagos
+Content-Type: application/json
+
+{
+  "citaId": 1,
+  "metodo": "Efectivo",
+  "monto": 1725,
+  "fecha": "2026-01-12T11:00:00",
+  "esAnticipo": false
+}
+
+### Reporte de citas del día
+GET {{Salon_Backend_HostAddress}}/api/reportes/citas-del-dia?fecha=2026-01-12
+Accept: application/json
+
+### Swagger
+GET {{Salon_Backend_HostAddress}}/swagger/index.html
