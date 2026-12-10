@@ -16,3 +16,14 @@
 .appointment-summary>div{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .appointment-summary>div>span{flex:1;min-width:0}
 .appointment-summary>div>strong{flex:0 0 auto;text-align:right;white-space:nowrap}
+.report-line{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:16px;width:100%}
+.report-line>span{display:flex;flex:1 1 auto;min-width:0;align-items:baseline;justify-content:flex-start;gap:9px}
+.report-line>span>strong{flex:0 1 auto}
+.report-line>span>small{color:var(--muted);font-size:10px;white-space:nowrap}
+.report-line>strong{flex:0 0 auto;text-align:right;white-space:nowrap}
+.service-choice>span{display:flex;flex:1 1 auto;min-width:0;flex-direction:column;align-items:flex-start;gap:3px}
+.service-choice>span>strong,.service-choice>span>small{display:block}
+.service-choice>span>small{color:var(--muted);font-size:10px;line-height:1.4}
+.appointment-summary>div{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:24px;width:100%}
+.appointment-summary>div>span{flex:1 1 auto;min-width:0;text-align:left}
+.appointment-summary>div>strong{flex:0 0 auto;text-align:right;white-space:nowrap}
