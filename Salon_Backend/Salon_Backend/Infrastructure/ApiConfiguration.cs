@@ -9,7 +9,7 @@ public static class ApiConfiguration
     public static IServiceCollection AddApiConfiguration(this IServiceCollection services)
     {
         services.AddCors(options => options.AddPolicy(CorsPolicy, policy => policy
-            .SetIsOriginAllowed(origin => Uri.TryCreate(origin, UriKind.Absolute, out var uri) && uri.IsLoopback)
+            .AllowAnyOrigin()
             .AllowAnyHeader()
             .AllowAnyMethod()));
         services.AddEndpointsApiExplorer();
