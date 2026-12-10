@@ -46,7 +46,8 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
             new Estilista { Id = 1, Nombre = "Sofía Martínez", Especialidad = "Color y tratamientos", Telefono = "9999-1001", Activo = true, PorcentajeComision = 40m },
             new Estilista { Id = 2, Nombre = "Camila Reyes", Especialidad = "Cortes y peinados", Telefono = "9999-1002", Activo = true, PorcentajeComision = 40m },
             new Estilista { Id = 3, Nombre = "Daniela Flores", Especialidad = "Uñas y maquillaje", Telefono = "9999-1003", Activo = true, PorcentajeComision = 35m },
-            new Estilista { Id = 4, Nombre = "Valeria Núñez", Especialidad = "Color y balayage", Telefono = "9999-1004", Activo = true, PorcentajeComision = 45m });
+            new Estilista { Id = 4, Nombre = "Valeria Núñez", Especialidad = "Color y balayage", Telefono = "9999-1004", Activo = true, PorcentajeComision = 45m },
+            new Estilista { Id = 5, Nombre = "Andrea Molina", Especialidad = "Tratamientos capilares", Telefono = "9999-1005", Activo = true, PorcentajeComision = 35m });
 
         modelBuilder.Entity<Cliente>().HasData(
             new Cliente { Id = 1, Nombre = "Ana López", Telefono = "9991-2001", Correo = "ana.lopez@example.com", FechaNacimiento = new DateTime(1990, 3, 15), Notas = "Prefiere productos sin fragancia" },
@@ -58,7 +59,7 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
 
         var horarios = new List<Horario>();
         var horarioId = 1;
-        foreach (var estilistaId in Enumerable.Range(1, 4))
+        foreach (var estilistaId in Enumerable.Range(1, 5))
         {
             foreach (var dia in new[] { DayOfWeek.Monday, DayOfWeek.Tuesday, DayOfWeek.Wednesday, DayOfWeek.Thursday, DayOfWeek.Friday, DayOfWeek.Saturday })
             {

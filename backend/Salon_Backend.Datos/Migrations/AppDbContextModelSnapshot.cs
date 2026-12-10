@@ -473,6 +473,15 @@ namespace Salon_Backend.Datos.Migrations
                             Nombre = "Valeria Núñez",
                             PorcentajeComision = 45m,
                             Telefono = "9999-1004"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Activo = true,
+                            Especialidad = "Tratamientos capilares",
+                            Nombre = "Andrea Molina",
+                            PorcentajeComision = 35m,
+                            Telefono = "9999-1005"
                         });
                 });
 
@@ -694,6 +703,54 @@ namespace Salon_Backend.Datos.Migrations
                             Id = 24,
                             DiaSemana = "Saturday",
                             EstilistaId = 4,
+                            HoraFin = new TimeSpan(0, 18, 0, 0, 0),
+                            HoraInicio = new TimeSpan(0, 8, 0, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 25,
+                            DiaSemana = "Monday",
+                            EstilistaId = 5,
+                            HoraFin = new TimeSpan(0, 18, 0, 0, 0),
+                            HoraInicio = new TimeSpan(0, 8, 0, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 26,
+                            DiaSemana = "Tuesday",
+                            EstilistaId = 5,
+                            HoraFin = new TimeSpan(0, 18, 0, 0, 0),
+                            HoraInicio = new TimeSpan(0, 8, 0, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 27,
+                            DiaSemana = "Wednesday",
+                            EstilistaId = 5,
+                            HoraFin = new TimeSpan(0, 18, 0, 0, 0),
+                            HoraInicio = new TimeSpan(0, 8, 0, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 28,
+                            DiaSemana = "Thursday",
+                            EstilistaId = 5,
+                            HoraFin = new TimeSpan(0, 18, 0, 0, 0),
+                            HoraInicio = new TimeSpan(0, 8, 0, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 29,
+                            DiaSemana = "Friday",
+                            EstilistaId = 5,
+                            HoraFin = new TimeSpan(0, 18, 0, 0, 0),
+                            HoraInicio = new TimeSpan(0, 8, 0, 0, 0)
+                        },
+                        new
+                        {
+                            Id = 30,
+                            DiaSemana = "Saturday",
+                            EstilistaId = 5,
                             HoraFin = new TimeSpan(0, 18, 0, 0, 0),
                             HoraInicio = new TimeSpan(0, 8, 0, 0, 0)
                         });
